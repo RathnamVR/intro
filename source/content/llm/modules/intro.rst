@@ -13,6 +13,6 @@ Introduces the architecture, training, and use cases of large-scale models such 
 .. raw:: html
 
    <video width="600" controls>
-     <source src="_static/UI.mp4" type="video/mp4">
+     <source src="../../../_static/UI.mp4" type="video/mp4">
      Your browser does not support the video tag.
    </video>
